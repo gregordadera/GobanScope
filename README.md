@@ -20,7 +20,7 @@ world.
 
 ## Safe with projects you do not trust
 
-Reading a project must never run it. Like its siblings, GopherScope will:
+Reading a project must never run it. Like every analyzer for CodeCivitas, GopherScope will:
 
 - never build, test or run the project, never run `go generate` or cgo, and never download modules;
 - read `go.mod` and `go.work` as data only;
@@ -30,12 +30,10 @@ Reading a project must never run it. Like its siblings, GopherScope will:
 
 Free and open source under the [Apache License 2.0](LICENSE). Copyright © 2026 Gregor Dadera.
 
-## Family
+## Made for CodeCivitas
 
-GopherScope belongs to a small family of code-model servers for CodeCivitas, all named *…Scope*:
-[EcmaScope](https://github.com/gregordadera/EcmaScope) for TypeScript and JavaScript,
-[SerpentScope](https://github.com/gregordadera/SerpentScope) for Python,
-[ElephantScope](https://github.com/gregordadera/ElephantScope) for PHP and
-[IslandScope](https://github.com/gregordadera/IslandScope) for Java and Kotlin.
+GopherScope writes its model for [CodeCivitas](https://github.com/gregordadera/CodeCivitas), which shows code as a city
+you can walk through with your AI agent. CodeCivitas lists every analyzer it can show, with its languages and status:
+[Where do the facts come from?](https://github.com/gregordadera/CodeCivitas#where-do-the-facts-come-from)
 
 *The Go gopher was designed by Renée French. GopherScope is not affiliated with the Go project or Google.*
