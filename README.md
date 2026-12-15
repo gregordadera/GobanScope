@@ -2,14 +2,12 @@
 
 **Code intelligence for Go over MCP.**
 
-> **Status: planned.** Nothing is built yet, and there is nothing to install. It follows its siblings
-> [EcmaScope](https://github.com/gregordadera/EcmaScope) (TypeScript and JavaScript) and
-> [SerpentScope](https://github.com/gregordadera/SerpentScope) (Python). Star or watch this repository to hear when it
-> begins.
+> **Status: in development.** There is no release yet, and nothing to install. Star or watch this repository to
+> hear when the first version is out.
 
 ## What it is meant to become
 
-GopherScope is planned as a local [MCP](https://modelcontextprotocol.io) server for Go projects. It will read a module
+GopherScope is being built as a local [MCP](https://modelcontextprotocol.io) server for Go projects. It will read a module
 or a workspace and let your AI agent ask about its structure instead of searching through files:
 
 - which packages, types, functions and methods a project has, and where they are declared,
