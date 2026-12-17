@@ -1,4 +1,4 @@
-# BurrowScope
+# GobanScope
 
 **Code intelligence for Go over MCP.**
 
@@ -7,7 +7,7 @@
 
 ## What it is meant to become
 
-BurrowScope is being built as a local [MCP](https://modelcontextprotocol.io) server for Go projects. It will read a module
+GobanScope is being built as a local [MCP](https://modelcontextprotocol.io) server for Go projects. It will read a module
 or a workspace and let your AI agent ask about its structure instead of searching through files:
 
 - which packages, types, functions and methods a project has, and where they are declared,
@@ -20,7 +20,7 @@ world.
 
 ## Safe with projects you do not trust
 
-Reading a project must never run it. Like every analyzer for CodeCivitas, BurrowScope will:
+Reading a project must never run it. Like every analyzer for CodeCivitas, GobanScope will:
 
 - never build, test or run the project, never run `go generate` or cgo, and never download modules;
 - read `go.mod` and `go.work` as data only;
@@ -32,8 +32,8 @@ Free and open source under the [Apache License 2.0](LICENSE). Copyright © 2026 
 
 ## Made for CodeCivitas
 
-BurrowScope writes its model for [CodeCivitas](https://github.com/gregordadera/CodeCivitas), which shows code as a city
+GobanScope writes its model for [CodeCivitas](https://github.com/gregordadera/CodeCivitas), which shows code as a city
 you can walk through with your AI agent. CodeCivitas lists every analyzer it can show, with its languages and status:
 [Where do the facts come from?](https://github.com/gregordadera/CodeCivitas#where-do-the-facts-come-from)
 
-*BurrowScope is not affiliated with the Go project or Google.*
+*GobanScope is not affiliated with the Go project or Google.*
